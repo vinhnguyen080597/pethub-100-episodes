@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+episodes/**/raw/
+episodes/**/clean_plates/
+episodes/**/ai_shots/
+episodes/**/audio/
+episodes/**/renders/
+packages/blender/base/*.blend1
+packages/pipelines/voice_profiles/*.wav
+tools/

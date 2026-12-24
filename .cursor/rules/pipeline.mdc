@@ -1,0 +1,4 @@
+- Mọi shot AI (Kling/Ray3.2/Blender) phải là clean plate không chứa chữ/nhãn.
+- Nhãn tiếng Việt, callout và spotlight chỉ render qua Remotion từ manifest.json.
+- Mọi file audio trong audio/norm_tts/ phải chuẩn hóa -16 LUFS trước khi ghép.
+- Không sửa trực tiếp các file trong tools/OpenMontage khi làm nhiệm vụ của tập.
