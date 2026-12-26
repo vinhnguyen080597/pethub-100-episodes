@@ -1,13 +1,36 @@
-node_modules/
-dist/
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Heavy media per episode
+**/raw/
+**/clean_plates/
+**/ai_shots/
+**/audio/
+**/renders/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.webm
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Python / Node
 .venv/
+.venv-whisperx/
+venv/
 __pycache__/
 *.pyc
-episodes/**/raw/
-episodes/**/clean_plates/
-episodes/**/ai_shots/
-episodes/**/audio/
-episodes/**/renders/
-packages/blender/base/*.blend1
-packages/pipelines/voice_profiles/*.wav
+node_modules/
+dist/
+
+# Reference tool (nested repo)
+**/tools/OpenMontage/
 tools/
+
+# OS / editor
+.DS_Store

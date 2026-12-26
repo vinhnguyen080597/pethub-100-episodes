@@ -1,4 +1,11 @@
-- Mọi shot AI (Kling/Ray3.2/Blender) phải là clean plate không chứa chữ/nhãn.
+- Mọi shot AI (Kling/Ray3.2/Blender) phải là clean plate không chứa chữ/nhãn/logo.
 - Nhãn tiếng Việt, callout và spotlight chỉ render qua Remotion từ manifest.json.
+- Shot AI/3D phải là clean plate, không chữ/nhãn/logo.
 - Mọi file audio trong audio/norm_tts/ phải chuẩn hóa -16 LUFS trước khi ghép.
 - Không sửa trực tiếp các file trong tools/OpenMontage khi làm nhiệm vụ của tập.
+- TTS mặc định: VieNeu-TTS 0.5B (Apache 2.0), chạy local. Không dùng VieNeu 0.3B hoặc v4 cho bản phát hành.
+- Không dùng CapCut; phụ đề động render trong Remotion từ audio/captions.json.
+- duration_sec lấy từ sync_durations.py, không gõ tay.
+- show_brand_badge mặc định false tới khi BCT duyệt; không nhắc PETHUB trong lời thoại/CTA ở giai đoạn này.
+- Luôn có dòng miễn trừ thú y với nội dung sức khỏe: "Thông tin mang tính tham khảo, hỏi bác sĩ thú y trước khi dùng thuốc".
+- Khi đăng video có cảnh mô phỏng AI, bật nhãn nội dung AI trên TikTok/YouTube.

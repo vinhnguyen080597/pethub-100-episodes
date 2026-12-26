@@ -3,60 +3,103 @@
     "slug": "ear_mites",
     "title": "Rận tai mèo: Vì sao lau bên ngoài vẫn tái phát?",
     "fps": 30,
-    "resolution": { "width": 1080, "height": 1920 },
+    "resolution": {
+        "width": 1080,
+        "height": 1920
+    },
+    "show_brand_badge": false,
+    "show_vet_disclaimer": true,
+    "captions": {
+        "enabled": true,
+        "position": 0.64
+    },
+    "audio_mix": {
+        "sfx_db": -20,
+        "bgm_db": -28
+    },
     "audio_pipeline": {
-      "tts_engine": "fish-speech",
-      "ref_voice": "packages/pipelines/voice_profiles/ref_voice.wav",
-      "normalize_lufs": -16
+        "tts_engine": "vieneu-0.5b",
+        "ref_voice": "packages/pipelines/voice_profiles/ref_voice.wav",
+        "normalize_lufs": -16,
+        "tts_speed": 1.15
     },
     "shots": [
-      {
-        "id": "s01",
-        "type": "real_pov",
-        "source": "episodes/ep001_ear_mites/raw/pov_hook.mp4",
-        "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s01.wav",
-        "narration": "Vén tai thấy mảng nâu sẫm như bã cà phê, nhiều người chỉ lau cửa tai rồi thôi.",
-        "callout": { "text": "Dịch tiết đặc trưng rận tai", "x": 0.56, "y": 0.48 }
-      },
-      {
-        "id": "s02",
-        "type": "transition_ai",
-        "source": "episodes/ep001_ear_mites/ai_shots/ep001_zoom_to_3d.mp4",
-        "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s02.wav",
-        "narration": "Đi sâu vào cấu trúc giải phẫu bên trong.",
-        "callout": null
-      },
-      {
-        "id": "s03",
-        "type": "exploded_3d_remotion",
-        "layers": [
-          "episodes/ep001_ear_mites/clean_plates/outer_ear.png",
-          "episodes/ep001_ear_mites/clean_plates/l_canal_cutaway.png",
-          "episodes/ep001_ear_mites/clean_plates/eardrum.png"
-        ],
-        "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s03.wav",
-        "narration": "Ống tai mèo gập khúc chữ L. Bông gòn khó chạm tới đáy, nên ráy và trứng rận tích tụ.",
-        "highlights": [
-          { "label": "Ống tai đứng", "at_sec": 1.0, "x": 0.52, "y": 0.36 },
-          { "label": "Khúc cua chữ L", "at_sec": 4.5, "x": 0.49, "y": 0.55 },
-          { "label": "Màng nhĩ", "at_sec": 9.5, "x": 0.44, "y": 0.68 }
-        ]
-      },
-      {
-        "id": "s04",
-        "type": "blender_loop",
-        "source": "episodes/ep001_ear_mites/ai_shots/ep001_otodectes_loop.mov",
-        "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s04.wav",
-        "narration": "Otodectes cynotis kích ứng niêm mạc và gây ngứa dữ dội, khiến mèo lắc đầu liên tục.",
-        "callout": { "text": "Otodectes cynotis (vi mô)", "x": 0.5, "y": 0.25 }
-      },
-      {
-        "id": "s05",
-        "type": "real_pov_cta",
-        "source": "episodes/ep001_ear_mites/raw/care_outer.mp4",
-        "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s05.wav",
-        "narration": "Chỉ vệ sinh phần nhìn thấy, dùng thuốc theo chỉ định thú y và lưu lịch nhỏ gáy trên Pethub.",
-        "pethub_badge": "Nhắc lịch nhỏ gáy & tái khám"
-      }
+        {
+            "id": "s01",
+            "type": "real_pov",
+            "source": "episodes/ep001_ear_mites/raw/pov_hook.jpg",
+            "duration_sec": 5.32,
+            "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s01.wav",
+            "narration": "Vén tai thấy mảng nâu sẫm như bã cà phê, nhiều người chỉ lau cửa tai rồi thôi.",
+            "callout": {
+                "text": "Dịch tiết đặc trưng rận tai",
+                "x": 0.56,
+                "y": 0.48
+            }
+        },
+        {
+            "id": "s02",
+            "type": "transition_ai",
+            "source": "episodes/ep001_ear_mites/ai_shots/ep001_zoom_to_3d.mp4",
+            "duration_sec": 2.4,
+            "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s02.wav",
+            "narration": "Đi sâu vào cấu trúc giải phẫu bên trong.",
+            "callout": null
+        },
+        {
+            "id": "s03",
+            "type": "exploded_3d_remotion",
+            "source": "episodes/ep001_ear_mites/ai_shots/ep001_l_canal_blender.mp4",
+            "duration_sec": 6.81,
+            "layers": [
+                "episodes/ep001_ear_mites/clean_plates/l_canal_3d_1080.png"
+            ],
+            "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s03.wav",
+            "narration": "Ống tai mèo gập khúc chữ L. Bông gòn khó chạm tới đáy, nên ráy và trứng rận tích tụ.",
+            "highlights": [
+                {
+                    "label": "Ống tai đứng",
+                    "at_sec": 1.17,
+                    "x": 0.44,
+                    "y": 0.5
+                },
+                {
+                    "label": "Khúc cua chữ L",
+                    "at_sec": 5.15,
+                    "x": 0.46,
+                    "y": 0.58
+                },
+                {
+                    "label": "Màng nhĩ",
+                    "at_sec": 6.76,
+                    "x": 0.78,
+                    "y": 0.48
+                }
+            ]
+        },
+        {
+            "id": "s04",
+            "type": "blender_loop",
+            "source": "episodes/ep001_ear_mites/ai_shots/ep001_otodectes_loop.mov",
+            "duration_sec": 5.28,
+            "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s04.wav",
+            "narration": "Otodectes cynotis kích ứng niêm mạc và gây ngứa dữ dội, khiến mèo lắc đầu liên tục.",
+            "callout": {
+                "text": "Otodectes cynotis",
+                "x": 0.5,
+                "y": 0.22
+            }
+        },
+        {
+            "id": "s05",
+            "type": "real_pov_cta",
+            "source": "episodes/ep001_ear_mites/raw/care_outer.mp4",
+            "duration_sec": 6.71,
+            "audio": "episodes/ep001_ear_mites/audio/norm_tts/ep001_s05.wav",
+            "narration": "Chỉ vệ sinh phần nhìn thấy thôi chưa đủ, mèo bị nặng tai hoặc tái phát nhiều lần thì nên đưa đi khám bác sĩ thú y.",
+            "narration_personal": "Chỉ vệ sinh phần nhìn thấy thôi chưa đủ, mèo bị nặng tai hoặc tái phát nhiều lần thì nên đưa đi khám bác sĩ thú y.",
+            "narration_pethub": "Chỉ vệ sinh phần nhìn thấy, dùng thuốc theo chỉ định thú y và lưu lịch nhỏ gáy trên Pethub.",
+            "pethub_badge": "Nhắc lịch nhỏ gáy & tái khám"
+        }
     ]
-  }
+}
