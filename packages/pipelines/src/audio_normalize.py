@@ -1,11 +1,14 @@
 from __future__ import annotations
 
 import argparse
+import shutil
 import subprocess
 from pathlib import Path
 
 
 def normalize_wav(src: Path, dst: Path, lufs: float = -16.0) -> None:
+    if shutil.which("ffmpeg") is None:
+        raise SystemExit("ffmpeg not found in PATH; cannot normalize TTS audio")
     dst.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
         "ffmpeg",

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "aspect_ratio": "9:16",
+  "resolution": { "width": 1080, "height": 1920 },
+  "fps": 30,
+  "look": "photorealistic medical macro endoscopy",
+  "positive_style": "photorealistic medical macro endoscopy, wet translucent feline tissue, subsurface scattering, fine micro-hairs, shallow depth of field, soft studio rim light, dark depth background, smooth cinematic camera motion, highly detailed",
+  "negative_prompt": "text, letters, labels, captions, watermark, logo, subtitles, cartoon, plastic look, low detail, flicker, morphing, deformed anatomy, extra limbs, blurry",
+  "clean_plate": true,
+  "camera_rules": {
+    "change_every_sec": [2.5, 4.0],
+    "easing": "ease-in-out",
+    "no_static_model_rotation_only": true
+  },
+  "story_rules": {
+    "always_show_cause_and_effect": true
+  },
+  "reference_image": {
+    "per_episode_hero_ref": "clean_plates/hero_ref.png",
+    "generator": "qwen-image-2.1",
+    "license_note": "Qwen-Image-2.1 is under the Qwen Research License (non-commercial). Do not use it for Pethub commercial release without a commercial license. Temporary fallback: Blender beauty first frame."
+  },
+  "audio_mix_db": { "voice": -16, "sfx_relative": -20, "bgm_relative": -28 },
+  "wan": {
+    "native_fps": 16,
+    "frame_rule": "4n+1",
+    "s02_model": "Wan-AI/Wan2.2-I2V-A14B via ComfyUI WanFirstLastFrameToVideo (no dedicated Wan 2.2 FLF2V checkpoint)",
+    "s03_s04_model": "alibaba-pai/Wan2.2-Fun-A14B-Control / Comfy wan2.2_fun_control_*_14B",
+    "license": "Apache-2.0"
+  }
+}
